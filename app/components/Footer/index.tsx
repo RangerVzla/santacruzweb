@@ -101,13 +101,6 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-3">
               <Image
-                src="/santacruz/cert-iso.png"
-                alt="Certificación ISO"
-                width={180}
-                height={96}
-                className="h-[96px] w-auto"
-              />
-              <Image
                 src="/santacruz/empresa-neuquina.png"
                 alt="Empresa Neuquina"
                 width={180}
